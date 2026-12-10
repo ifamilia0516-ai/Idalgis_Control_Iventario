@@ -27,24 +27,22 @@ Aplicación de escritorio hecha en C# (Windows Forms) en un solo formulario (`fr
 ## Capturas
 
 ### Registro inicial (102 - Aceite)
-![Registro inicial](capturas/Captura1.jpg)
+![Registro inicial](https://github.com/ifamilia0516-ai/Idalgis_Control_Iventario/blob/main/Captura1.png?raw=true)
 
 ### Confirmación de salida de 7 unidades
-![Confirmación de salida](capturas/Captura2.jpg)
+![Confirmación de salida](https://github.com/ifamilia0516-ai/Idalgis_Control_Iventario/blob/main/Captura2.png?raw=true)
 
 ### Salida aplicada (Existencia: 3, Valor: RD$ 1,800.00)
-![Salida aplicada](capturas/Captura3.jpg)
+![Salida aplicada](https://github.com/ifamilia0516-ai/Idalgis_Control_Iventario/blob/main/Captura3.png?raw=true)
 
 ### Alerta de reposición (Existencia <= Mínimo)
-![Alerta de reposición](capturas/Captura4.jpg)
+![Alerta de reposición](https://github.com/ifamilia0516-ai/Idalgis_Control_Iventario/blob/main/Captura4.png?raw=true)
 
 ### Entrada de 5 unidades aplicada
-![Entrada aplicada](capturas/Captura5.jpg)
+![Entrada aplicada](https://github.com/ifamilia0516-ai/Idalgis_Control_Iventario/blob/main/Captura5.png?raw=true)
 
 ### Movimiento de salida de 25 unidades ingresado
-![Movimiento de 25](capturas/Captura6.jpg)
+![Movimiento de 25](https://github.com/ifamilia0516-ai/Idalgis_Control_Iventario/blob/main/Captura6.png?raw=true)
 
 ### Error por salida mayor a la existencia con ErrorProvider
-![Error en salida](capturas/Captura7.jpg)
-
-
+![Error en salida](https://github.com/ifamilia0516-ai/Idalgis_Control_Iventario/blob/main/Captura7.png?raw=true)
